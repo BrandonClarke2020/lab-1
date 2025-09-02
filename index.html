@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lab 1</title>
+  </head>
+  <body>
+    <header>
+      <img
+        src="https://pngimg.com/uploads/palm_tree/palm_tree_PNG93281.png"
+        alt="Palm Tree"
+      >
+      <h1>Brown Stew Fish</h1>
+      <img
+        class="reverse"
+        src="https://pngimg.com/uploads/palm_tree/palm_tree_PNG93281.png"
+        alt="Palm Tree"
+      >
+    </header>
+    <main>
+      <div>
+        <h2>Ingridients</h2>
+        <ul id="ingridents-list">
+          <script>
+            const ingridents = [
+              "Red Snapper Fish",
+              "Salt",
+              "Black Pepper",
+              "Vegetable Oil",
+              "Red Onion",
+              "Green Onion",
+              "Bell Pepper",
+              "Garlic",
+              "Thyme",
+              "Scotch Bonnet Pepper",
+              "Tomato Ketchup",
+              "Soy Sauce",
+              "Browning Sauce",
+              "Lemon",
+              "Vinegar",
+            ];
+            document.write(
+              ingridents
+                .map((ingrident) => `<li class="ingrident">${ingrident}</li>`)
+                .join(""),
+            );
+          </script>
+        </ul>
+      </div>
+      <div>
+        <h2>Procedure</h2>
+        <ol>
+          <li>
+            Cut garlic into cloves, slice bell peppers into strips, cut red
+            onions into rings, and slice green onions into small pieces.
+          </li>
+          <li>
+            Using a knife, make 2 to 3 slits on each side of the fish. Apply
+            salt, pepper, a splash of vinegar, a squeeze of lemon, and any extra
+            seasonings of your choice to the fish. Let it marinate for at least
+            30 minutes.
+          </li>
+          <li>
+            Add enough oil to a frying pan to coat the surface and heat over
+            medium heat. Add cloves of garlic and onion to the oil and sauté
+            until a slight fragrance.
+          </li>
+          <li>
+            Add fish to the fying pan. Fry until crispy and can be flipped
+            without breaking easily. Fry both sides. Then set to low heat.
+          </li>
+          <li>
+            Add bell peppers, thyme, scotch bonnet pepper, and green onions to
+            the frying pan. Stir fry for a few minutes.
+          </li>
+          <li>
+            Add ketchup, soy sauce, browning sauce, and a splash of water to
+            create a sauce. Cover frying pan and raise heat to medium. Let it
+            sit for 2 to 5 minutes.
+          </li>
+          <li>
+            Serve with rice and greens such as cabbage and enjoy.
+            <img src="/image.png" alt="Brown Stew Fish">
+          </li>
+        </ol>
+      </div>
+    </main>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const items = document.getElementsByTagName("li");
+        for (let i = 0; i < items.length; i++) {
+          items[i].addEventListener("click", () => {
+            items[i].classList.toggle("strike");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

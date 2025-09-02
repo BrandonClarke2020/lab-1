@@ -1,0 +1,49 @@
+body {
+  background-color: #c3ddf9;
+}
+
+header {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+}
+h2 {
+  text-align: center;
+}
+
+ol {
+  max-width: 60rem;
+  line-height: 1.4rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+  width: fit-content;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+li:hover {
+  transform: scale(1.025);
+  font-weight: bold;
+}
+
+li img {
+  display: block;
+  max-width: 20rem;
+}
+
+header img {
+  max-width: 10rem;
+  height: auto;
+  margin: 0 1rem;
+}
+
+.strike {
+  text-decoration: line-through;
+}
+
+.reverse {
+  transform: scale(-1, 1);
+}
